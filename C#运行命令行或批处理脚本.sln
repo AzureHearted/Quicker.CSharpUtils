@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C#运行命令行或批处理脚本", ".\C#运行命令行或批处理脚本\C#运行命令行或批处理脚本.csproj", "{BD6E43F0-5430-4EE0-9B08-D4DC3486F110}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "使用系统API搜索文件", ".\使用系统API搜索文件\使用系统API搜索文件.csproj", "{6AA06C0C-AF02-46F4-A1E8-E174F9828354}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD6E43F0-5430-4EE0-9B08-D4DC3486F110}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD6E43F0-5430-4EE0-9B08-D4DC3486F110}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD6E43F0-5430-4EE0-9B08-D4DC3486F110}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD6E43F0-5430-4EE0-9B08-D4DC3486F110}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AA06C0C-AF02-46F4-A1E8-E174F9828354}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AA06C0C-AF02-46F4-A1E8-E174F9828354}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AA06C0C-AF02-46F4-A1E8-E174F9828354}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AA06C0C-AF02-46F4-A1E8-E174F9828354}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {319BEC4D-B5EE-4FDB-B74D-4B590CAC390C}
+	EndGlobalSection
+EndGlobal
